@@ -1,0 +1,11 @@
+# Core LLM SDKs
+google-genai>=0.1.1
+openai>=1.0.0
+
+# Environment Variable Management
+python-dotenv>=1.0.0
+
+# RAG & Vector Database Dependencies
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+pypdf>=3.0.0

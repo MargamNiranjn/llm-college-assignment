@@ -1,0 +1,30 @@
+# Environment files containing secret keys
+.env
+*.env
+
+# Python Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python Cache and Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# ChromaDB & Vector Store Artifacts
+chroma_db/
+*.chroma
+*.sqlite3
+
+# IDE / Editor Files
+.vscode/
+.idea/
+*.swp
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
